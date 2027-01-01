@@ -1,6 +1,6 @@
 <div align="center">
 
-# Reza Abdollahi
+# Reza Abdollahi <img src="https://github.com/mupezzuol/mupezzuol/blob/master/assets/earth.gif" width="22" height="22" alt="">
 
 ### Full-Stack Software Engineer · Tehran, Iran · Remote, European hours
 
@@ -12,6 +12,10 @@
 [![Email](https://img.shields.io/badge/Email-srezaabdollahi7@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srezaabdollahi7@gmail.com)
 
 </div>
+
+<p align="center">
+  <img alt="Coding" width="720" src="https://raw.githubusercontent.com/sugith10/images/main/gif/mario-working.gif">
+</p>
 
 ---
 
