@@ -6,9 +6,6 @@
 
 **I build production SaaS end to end — and I operate what I ship.**
 
-<p align="center">
-<a href="mailto:srezaabdollahi7@gmail.com"><img src="https://raw.githubusercontent.com/Rezaabdollahi7/Rezaabdollahi7/main/assets/btn-email.svg?v=2" height="48" alt="Email Reza Abdollahi" /></a>&nbsp;&nbsp;<a href="https://t.me/rezaabdollahi7"><img src="https://raw.githubusercontent.com/Rezaabdollahi7/Rezaabdollahi7/main/assets/btn-telegram.svg?v=2" height="48" alt="Message Reza Abdollahi on Telegram" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/rezaabdollahi7/"><img src="https://raw.githubusercontent.com/Rezaabdollahi7/Rezaabdollahi7/main/assets/btn-linkedin.svg?v=2" height="48" alt="Reza Abdollahi on LinkedIn" /></a>&nbsp;&nbsp;<a href="https://srezadev.ir/files/reza-abdollahi-resume.pdf"><img src="https://raw.githubusercontent.com/Rezaabdollahi7/Rezaabdollahi7/main/assets/btn-cv.svg?v=2" height="48" alt="Download Reza Abdollahi's CV" /></a>&nbsp;&nbsp;<a href="https://srezadev.ir"><img src="https://raw.githubusercontent.com/Rezaabdollahi7/Rezaabdollahi7/main/assets/btn-portfolio.svg?v=2" height="48" alt="Reza Abdollahi's portfolio" /></a>
-</p>
 
 </div>
 
@@ -25,6 +22,10 @@ My strongest proof is **[Dofixo](https://dofixo.ir)** — a live multi-tenant Sa
 I currently work as a Software Engineer at **Siemenspart** and previously built the **FarmSens** smart-agriculture web application end to end. I use an AI-augmented workflow (Claude, Antigravity and other agentic tools) with human-owned architecture, review, security and deployment.
 
 > Open to remote full-stack roles and freelance projects — especially with European companies, Germany first.
+
+<p align="center">
+<a href="mailto:srezaabdollahi7@gmail.com"><img src="https://raw.githubusercontent.com/Rezaabdollahi7/Rezaabdollahi7/main/assets/btn-email.svg?v=2" height="48" alt="Email Reza Abdollahi" /></a>&nbsp;&nbsp;<a href="https://t.me/rezaabdollahi7"><img src="https://raw.githubusercontent.com/Rezaabdollahi7/Rezaabdollahi7/main/assets/btn-telegram.svg?v=2" height="48" alt="Message Reza Abdollahi on Telegram" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/rezaabdollahi7/"><img src="https://raw.githubusercontent.com/Rezaabdollahi7/Rezaabdollahi7/main/assets/btn-linkedin.svg?v=2" height="48" alt="Reza Abdollahi on LinkedIn" /></a>&nbsp;&nbsp;<a href="https://srezadev.ir/files/reza-abdollahi-resume.pdf"><img src="https://raw.githubusercontent.com/Rezaabdollahi7/Rezaabdollahi7/main/assets/btn-cv.svg?v=2" height="48" alt="Download Reza Abdollahi's CV" /></a>&nbsp;&nbsp;<a href="https://srezadev.ir"><img src="https://raw.githubusercontent.com/Rezaabdollahi7/Rezaabdollahi7/main/assets/btn-portfolio.svg?v=2" height="48" alt="Reza Abdollahi's portfolio" /></a>
+</p>
 
 ## Featured work
 
