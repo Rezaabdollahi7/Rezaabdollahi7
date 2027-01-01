@@ -6,10 +6,13 @@
 
 **I build production SaaS end to end — and I operate what I ship.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-srezadev.ir-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://srezadev.ir)
-[![Resume](https://img.shields.io/badge/Resume-PDF-2563eb?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://srezadev.ir/files/reza-abdollahi-resume.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rezaabdollahi7-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rezaabdollahi7/)
-[![Email](https://img.shields.io/badge/Email-srezaabdollahi7@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srezaabdollahi7@gmail.com)
+<p align="center">
+<a href="mailto:srezaabdollahi7@gmail.com"><img src="https://raw.githubusercontent.com/Rezaabdollahi7/Rezaabdollahi7/main/assets/btn-email.svg" height="44" alt="Email Reza Abdollahi" /></a>
+<a href="https://t.me/rezaabdollahi7"><img src="https://raw.githubusercontent.com/Rezaabdollahi7/Rezaabdollahi7/main/assets/btn-telegram.svg" height="44" alt="Message Reza Abdollahi on Telegram" /></a>
+<a href="https://www.linkedin.com/in/rezaabdollahi7/"><img src="https://raw.githubusercontent.com/Rezaabdollahi7/Rezaabdollahi7/main/assets/btn-linkedin.svg" height="44" alt="Reza Abdollahi on LinkedIn" /></a>
+<a href="https://srezadev.ir/files/reza-abdollahi-resume.pdf"><img src="https://raw.githubusercontent.com/Rezaabdollahi7/Rezaabdollahi7/main/assets/btn-cv.svg" height="44" alt="Download Reza Abdollahi's CV" /></a>
+<a href="https://srezadev.ir"><img src="https://raw.githubusercontent.com/Rezaabdollahi7/Rezaabdollahi7/main/assets/btn-portfolio.svg" height="44" alt="Reza Abdollahi's portfolio" /></a>
+</p>
 
 </div>
 
